@@ -675,5 +675,119 @@
    "search": 2.93,
    "searchChange": -0.154
   }
+ },
+ "2026-11-30": {
+  "ondisk": {
+   "downloads": 973689,
+   "rating": 4.76,
+   "ratingCount": 15423,
+   "search": 100.0,
+   "searchChange": -0.165
+  },
+  "filesun": {
+   "downloads": 786872,
+   "rating": 4.71,
+   "ratingCount": 15139,
+   "search": 42.58,
+   "searchChange": 0.02
+  },
+  "yesfile": {
+   "downloads": 691039,
+   "rating": 3.83,
+   "ratingCount": 1616,
+   "search": 62.19,
+   "searchChange": -0.132
+  },
+  "filejo": {
+   "downloads": 303917,
+   "rating": 4.35,
+   "ratingCount": 451,
+   "search": 91.88,
+   "searchChange": -0.148
+  },
+  "filemong": {
+   "downloads": 264348,
+   "rating": 4.82,
+   "ratingCount": 5036,
+   "search": 24.14,
+   "searchChange": -0.183
+  },
+  "tple": {
+   "downloads": 171807,
+   "rating": 4.93,
+   "ratingCount": 1945,
+   "search": 18.34,
+   "searchChange": -0.145
+  },
+  "filecookie": {
+   "downloads": 61190,
+   "rating": 4.58,
+   "ratingCount": 1198,
+   "search": 24.67,
+   "searchChange": -0.403
+  },
+  "kdisk": {
+   "downloads": 63812,
+   "rating": 4.81,
+   "ratingCount": 610,
+   "search": 29.97,
+   "searchChange": -0.159
+  },
+  "ggulfile": {
+   "downloads": 199487,
+   "rating": 4.59,
+   "ratingCount": 2826,
+   "search": 10.97,
+   "searchChange": -0.179
+  },
+  "filenori": {
+   "downloads": 87578,
+   "rating": 4.26,
+   "ratingCount": 215,
+   "search": 39.37,
+   "searchChange": -0.148
+  },
+  "filebogo": {
+   "downloads": 193831,
+   "rating": 3.52,
+   "ratingCount": 4036,
+   "search": 5.53,
+   "searchChange": -0.155
+  },
+  "filemaru": {
+   "downloads": 225711,
+   "rating": 2.44,
+   "ratingCount": 752,
+   "search": 12.46,
+   "searchChange": -0.182
+  },
+  "ssadafile": {
+   "downloads": 232158,
+   "rating": 4.46,
+   "ratingCount": 2169,
+   "search": 4.13,
+   "searchChange": -0.172
+  },
+  "filecity": {
+   "downloads": 60150,
+   "rating": 3.91,
+   "ratingCount": 114,
+   "search": 26.19,
+   "searchChange": -0.176
+  },
+  "todisk": {
+   "downloads": 72999,
+   "rating": 3.11,
+   "ratingCount": 221,
+   "search": 13.94,
+   "searchChange": -0.081
+  },
+  "filestar": {
+   "downloads": 16675,
+   "rating": 3.78,
+   "ratingCount": 23,
+   "search": 2.96,
+   "searchChange": -0.133
+  }
  }
 }
