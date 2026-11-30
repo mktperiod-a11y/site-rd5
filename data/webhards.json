@@ -225,41 +225,6 @@
       }
     },
     {
-      "id": "ggulfile",
-      "name": "꿀파일",
-      "status": "ready",
-      "url": "https://ggulfile.com/",
-      "logo": "assets/ggul.svg",
-      "color": "#f5b301",
-      "score": "3.8",
-      "reason": "가입 혜택과 단순한 이용 흐름으로 알려진 서비스",
-      "tags": "#가입혜택 #간결UI",
-      "benefits": [
-        {
-          "kind": "join",
-          "text": "가입 300P"
-        },
-        {
-          "kind": "event",
-          "text": "페이백 이벤트"
-        }
-      ],
-      "metrics": {
-        "playApp": "com.ggulfile.app.ggulfile_app",
-        "downloads": 199487,
-        "rating": 4.59,
-        "ratingCount": 2826,
-        "search": 10.97,
-        "searchChange": -0.179
-      },
-      "index": 58.1,
-      "parts": {
-        "popularity": 14.3,
-        "usability": 25.4,
-        "affection": 18.5
-      }
-    },
-    {
       "id": "kdisk",
       "name": "케이디스크",
       "status": "ready",
@@ -587,17 +552,16 @@
       "yesfile": 2,
       "filejo": 3,
       "filemong": 4,
-      "ggulfile": 5,
-      "tple": 6,
-      "kdisk": 7,
-      "filecookie": 8,
-      "filenori": 9,
-      "filebogo": 10,
-      "ssadafile": 11,
-      "filemaru": 12,
-      "filecity": 13,
-      "todisk": 14,
-      "filestar": 15
+      "tple": 5,
+      "kdisk": 6,
+      "filecookie": 7,
+      "filenori": 8,
+      "filebogo": 9,
+      "ssadafile": 10,
+      "filemaru": 11,
+      "filecity": 12,
+      "todisk": 13,
+      "filestar": 14
     }
   }
 }
