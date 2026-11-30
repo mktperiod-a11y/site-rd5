@@ -155,34 +155,6 @@
       "index": 72.6
     },
     {
-      "id": "ggulfile",
-      "name": "꿀파일",
-      "status": "ready",
-      "url": "https://ggulfile.com/",
-      "logo": "assets/ggul.svg",
-      "color": "#f5b301",
-      "score": "3.6",
-      "reason": "가입 혜택과 단순한 이용 흐름으로 알려진 서비스",
-      "tags": "#가입혜택 #간결UI",
-      "benefits": [
-        {
-          "kind": "join",
-          "text": "가입 300P"
-        },
-        {
-          "kind": "event",
-          "text": "페이백 이벤트"
-        }
-      ],
-      "metrics": {
-        "playApp": "com.ggulfile.app.ggulfile_app",
-        "downloads": 185153,
-        "rating": 4.59,
-        "ratingCount": 2745
-      },
-      "index": 72.6
-    },
-    {
       "id": "tple",
       "name": "티플",
       "status": "ready",
