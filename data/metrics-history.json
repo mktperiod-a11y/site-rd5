@@ -740,5 +740,112 @@
    "search": 2.96,
    "searchChange": -0.133
   }
+ },
+ "2026-12-07": {
+  "ondisk": {
+   "downloads": 975706,
+   "rating": 4.76,
+   "ratingCount": 15455,
+   "search": 100.0,
+   "searchChange": -0.144
+  },
+  "filesun": {
+   "downloads": 788032,
+   "rating": 4.72,
+   "ratingCount": 15175,
+   "search": 41.03,
+   "searchChange": -0.315
+  },
+  "yesfile": {
+   "downloads": 692457,
+   "rating": 3.8,
+   "ratingCount": 1624,
+   "search": 62.74,
+   "searchChange": -0.131
+  },
+  "filejo": {
+   "downloads": 304831,
+   "rating": 4.31,
+   "ratingCount": 453,
+   "search": 91.9,
+   "searchChange": -0.151
+  },
+  "filemong": {
+   "downloads": 264636,
+   "rating": 4.82,
+   "ratingCount": 5037,
+   "search": 24.02,
+   "searchChange": -0.167
+  },
+  "tple": {
+   "downloads": 172314,
+   "rating": 4.88,
+   "ratingCount": 1949,
+   "search": 19.08,
+   "searchChange": 0.02
+  },
+  "kdisk": {
+   "downloads": 65369,
+   "rating": 4.89,
+   "ratingCount": 619,
+   "search": 29.94,
+   "searchChange": -0.15
+  },
+  "filenori": {
+   "downloads": 87911,
+   "rating": 4.26,
+   "ratingCount": 215,
+   "search": 39.37,
+   "searchChange": -0.143
+  },
+  "filecookie": {
+   "downloads": 61549,
+   "rating": 4.55,
+   "ratingCount": 1209,
+   "search": 22.4,
+   "searchChange": -0.49
+  },
+  "filebogo": {
+   "downloads": 193988,
+   "rating": 3.52,
+   "ratingCount": 4036,
+   "search": 5.53,
+   "searchChange": -0.141
+  },
+  "ssadafile": {
+   "downloads": 232390,
+   "rating": 4.46,
+   "ratingCount": 2171,
+   "search": 4.08,
+   "searchChange": -0.147
+  },
+  "filemaru": {
+   "downloads": 225819,
+   "rating": 2.44,
+   "ratingCount": 752,
+   "search": 12.49,
+   "searchChange": -0.141
+  },
+  "filecity": {
+   "downloads": 60150,
+   "rating": 3.91,
+   "ratingCount": 114,
+   "search": 26.06,
+   "searchChange": -0.156
+  },
+  "todisk": {
+   "downloads": 73220,
+   "rating": 3.13,
+   "ratingCount": 222,
+   "search": 14.18,
+   "searchChange": -0.097
+  },
+  "filestar": {
+   "downloads": 16755,
+   "rating": 3.78,
+   "ratingCount": 23,
+   "search": 2.95,
+   "searchChange": -0.172
+  }
  }
 }
