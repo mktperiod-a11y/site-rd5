@@ -155,34 +155,6 @@
       "index": 72.6
     },
     {
-      "id": "tple",
-      "name": "티플",
-      "status": "ready",
-      "url": "https://www.tple.co.kr/",
-      "logo": "assets/tple.svg",
-      "color": "#64748b",
-      "score": "3.6",
-      "reason": "합법 콘텐츠 중심으로 영화·드라마를 둘러보기 좋은 서비스",
-      "tags": "#합법콘텐츠 #영화드라마",
-      "benefits": [
-        {
-          "kind": "join",
-          "text": "본인인증 1,000B"
-        },
-        {
-          "kind": "event",
-          "text": "앱 리뷰 스토어당 3,000P"
-        }
-      ],
-      "metrics": {
-        "playApp": "kr.co.tple.downapp",
-        "downloads": 169208,
-        "rating": 4.91,
-        "ratingCount": 1866
-      },
-      "index": 71.0
-    },
-    {
       "id": "kdisk",
       "name": "케이디스크",
       "status": "ready",
