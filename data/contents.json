@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "names": {
     "나혼자산다": "나 혼자 산다",
     "1박2일": "1박 2일",
@@ -18,117 +18,117 @@
   },
   "genres": {},
   "movie": {
-    "period": "2026.11.23 ~ 2026.11.29",
+    "period": "2026.11.30 ~ 2026.12.06",
     "items": [
       {
         "title": "폭설",
         "opened": "2026-11-18",
-        "audience": 379692,
+        "audience": 282626,
         "change": 0
+      },
+      {
+        "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "opened": "2026-12-03",
+        "audience": 173111,
+        "change": 20
       },
       {
         "title": "헥스: 마녀왕국",
         "opened": "2026-11-25",
-        "audience": 162559,
-        "change": null
+        "audience": 108000,
+        "change": -1
       },
       {
         "title": "슬픈 열대",
         "opened": "2026-11-25",
-        "audience": 132057,
-        "change": 37
+        "audience": 61501,
+        "change": -1
       },
       {
         "title": "극장판 치이카와: 인어 섬의 비밀",
         "opened": "2026-09-30",
-        "audience": 100058,
-        "change": -2
-      },
-      {
-        "title": "헝거게임 50번째 추첨의 날",
-        "opened": "2026-11-18",
-        "audience": 62009,
+        "audience": 58243,
         "change": -1
       }
     ]
   },
   "drama": {
-    "period": "2026.11.23 ~ 2026.11.29",
+    "period": "2026.11.30 ~ 2026.12.06",
     "items": [
       {
         "title": "사랑이온다",
         "channel": "KBS2",
-        "rating": 16.1,
-        "board": "지상파",
-        "change": 0
-      },
-      {
-        "title": "100일의거짓말",
-        "channel": "tvN",
-        "rating": 12.33,
-        "board": "케이블",
-        "change": 0
-      },
-      {
-        "title": "엄마가미쳤어요",
-        "channel": "KBS1",
-        "rating": 11.0,
+        "rating": 17.0,
         "board": "지상파",
         "change": 0
       },
       {
         "title": "굿파트너2",
         "channel": "SBS",
-        "rating": 9.3,
+        "rating": 12.5,
         "board": "지상파",
-        "change": 1
+        "change": 2
+      },
+      {
+        "title": "엄마가미쳤어요",
+        "channel": "KBS1",
+        "rating": 10.8,
+        "board": "지상파",
+        "change": 0
       },
       {
         "title": "욕망의덫",
         "channel": "KBS2",
-        "rating": 8.4,
-        "board": "지상파",
-        "change": -1
-      }
-    ]
-  },
-  "variety": {
-    "period": "2026.11.23 ~ 2026.11.29",
-    "items": [
-      {
-        "title": "1박 2일",
-        "channel": "KBS2",
-        "rating": 7.5,
+        "rating": 8.8,
         "board": "지상파",
         "change": 1
       },
       {
+        "title": "가족관계증명서",
+        "channel": "MBC",
+        "rating": 5.5,
+        "board": "지상파",
+        "change": null
+      }
+    ]
+  },
+  "variety": {
+    "period": "2026.11.30 ~ 2026.12.06",
+    "items": [
+      {
+        "title": "1박 2일",
+        "channel": "KBS2",
+        "rating": 8.0,
+        "board": "지상파",
+        "change": 0
+      },
+      {
         "title": "미운 우리 새끼",
         "channel": "SBS",
-        "rating": 7.4,
+        "rating": 7.9,
         "board": "지상파",
-        "change": -1
+        "change": 0
+      },
+      {
+        "title": "한국인의밥상",
+        "channel": "KBS1",
+        "rating": 7.1,
+        "board": "지상파",
+        "change": null
       },
       {
         "title": "인간극장",
         "channel": "KBS1",
-        "rating": 6.7,
+        "rating": 7.0,
         "board": "지상파",
-        "change": 0
+        "change": -1
       },
       {
         "title": "전국노래자랑",
         "channel": "KBS1",
-        "rating": 5.9,
+        "rating": 6.6,
         "board": "지상파",
-        "change": 0
-      },
-      {
-        "title": "6시 내고향",
-        "channel": "KBS1",
-        "rating": 5.8,
-        "board": "지상파",
-        "change": 0
+        "change": -1
       }
     ]
   }
