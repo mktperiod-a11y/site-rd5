@@ -24,7 +24,7 @@
 }
 /* numbered criteria use the same icon tile as the home boxes */
 .box-icon.num {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 14px;
   font-weight: 700;
 }
@@ -225,7 +225,7 @@
   color: var(--navy);
 }
 .ct-row:first-child .ct-rank {
-  color: var(--blue);
+  color: var(--blue-ink);
 }
 .ct-name {
   display: flex;
@@ -276,7 +276,7 @@
 }
 .ct-tip b {
   margin-right: 8px;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 12px;
   font-weight: 800;
 }
@@ -539,7 +539,7 @@
   font-size: 13px !important;
 }
 .detail-note a {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 600;
 }
 /* sign-up benefits and events: two plain panels side by side */
@@ -667,7 +667,7 @@
 }
 .pick-rank {
   width: 22px;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-style: italic;
   text-align: center;
 }
