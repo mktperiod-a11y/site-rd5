@@ -4,7 +4,8 @@
   --box-radius: 13px;
   --gap: 16px;
   --text: #4a5868;
-  --blue: #087df2;
+  --blue: #008fd8;
+  --blue-ink: #0079bd;
   --navy: #17212b;
   --bg: #f4f7fb;
   --line: #e2e8f0;
@@ -100,9 +101,9 @@ header {
   display: none;
 }
 .live-badge.collecting {
-  border-color: #cfe0fb;
-  background: #eef5ff;
-  color: var(--blue);
+  border-color: #c3e7fa;
+  background: #e9f7fe;
+  color: var(--blue-ink);
 }
 .live-badge.collecting .live-dot,
 .live-badge.collecting .live-dot:after {
@@ -170,14 +171,14 @@ header {
 }
 /* top three: the same flag size with a TOP caption, in three steps of blue, deepest first, and a faint sky-blue edge */
 .card.top {
-  --flag: #0a4fc4;
-  border-color: #cfe7fb;
+  --flag: #0074b3;
+  border-color: #c0e6fa;
 }
 .card.top:nth-child(2) {
-  --flag: #1570e8;
+  --flag: #008fd8;
 }
 .card.top:nth-child(3) {
-  --flag: #3d8ff0;
+  --flag: #16a1ec;
 }
 .card.top .rank-flag {
   padding-top: 7px;
@@ -336,7 +337,7 @@ header {
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: #eaf4ff;
+  background: #e6f6fe;
 }
 /* every box icon: same outlined rounded frame, one stroke weight */
 .box-icon svg {
@@ -387,8 +388,8 @@ header {
   color: #e5484d;
 }
 .mv.down {
-  background: #e9f1ff;
-  color: #2f6fde;
+  background: #e3f4fd;
+  color: #087ecb;
 }
 .mv.same {
   background: #f1f3f6;
@@ -411,7 +412,7 @@ header {
   font-weight: 700;
 }
 .live-row.r1 b {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 26px;
 }
 .live-row.r1 .live-name {
@@ -424,7 +425,7 @@ header {
   background: var(--blue);
 }
 .live-row.r1 small {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 13px;
   font-weight: 700;
 }
@@ -552,7 +553,7 @@ header {
   color: var(--navy);
 }
 .next-update {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -749,7 +750,7 @@ header {
   stroke: none;
 }
 .info-btn:focus-visible {
-  outline: 3px solid #62aff8;
+  outline: 3px solid #57c5f7;
   outline-offset: 2px;
 }
 .info-pop {
@@ -826,7 +827,7 @@ header {
   color: var(--navy);
 }
 .summary a {
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 700;
 }
 /* one answer open at a time; Q and A marks set questions apart from answers */
@@ -888,7 +889,7 @@ header {
   transform: rotate(225deg);
 }
 .faq-item summary:hover {
-  color: var(--blue);
+  color: var(--blue-ink);
 }
 .faq-item p {
   position: relative;
@@ -1076,7 +1077,7 @@ header {
 .brand-mark {
   width: 40px;
   height: 40px;
-  color: #087df2;
+  color: #008fd8;
 }
 .brand-word {
   display: flex;
@@ -1145,7 +1146,7 @@ img {
 .drawer button:focus-visible,
 .brand-link:focus-visible,
 .menu a:focus-visible {
-  outline: 3px solid #62aff8;
+  outline: 3px solid #57c5f7;
   outline-offset: 3px;
 }
 .cards,

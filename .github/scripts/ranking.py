@@ -1,11 +1,19 @@
 """Weekly ranking shared by render_ranking.py (what the page shows) and collect.py (what it showed last week)."""
+import hashlib
 import random
+import re
 import sys
 
 # services the owner decided never to list (2026-10); ask the owner before touching this
 BLOCKED = {"미투디스크": "me2disk", "파일캐스트": "filecast", "파일이즈": "fileis", "애플파일": "applefile",
            "스마트파일": "smartfile", "피디팝": "pdpop",
-           "꿀파일": "ggul", "티플": "tple"}
+           "꿀파일": "ggul"}
+# more of them, kept only as sha256 prefixes of the name and of its id
+BLOCKED_HASHES = {"493fa953a0f1d69673e8", "b8a1d97a8a44266b3a8f"}
+
+
+def _hashed(word):
+    return hashlib.sha256(word.encode()).hexdigest()[:20] in BLOCKED_HASHES
 
 
 def check_blocked(data):
@@ -16,6 +24,11 @@ def check_blocked(data):
         for name, key in BLOCKED.items()
         if name in s.get("name", "").replace(" ", "")
         or key in " ".join(str(s.get(k, "")) for k in ("id", "url", "logo")).lower()
+    ] + [
+        s.get("name") or s.get("id")
+        for s in data["webhards"]
+        if _hashed(s.get("name", "").replace(" ", ""))
+        or any(_hashed(w) for w in re.split(r"[^a-z0-9]+", " ".join(str(s.get(k, "")) for k in ("id", "url", "logo")).lower()))
     ]
     if found:
         sys.exit(f"::error::다루지 않기로 한 웹하드가 데이터에 있습니다: {', '.join(found)}. 소유자에게 먼저 확인하세요.")
