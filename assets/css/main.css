@@ -90,10 +90,10 @@ header {
   align-items: center;
   gap: 8px;
   padding: 4px 11px 4px 10px;
-  border: 1px solid #d5eadf;
+  border: 1px solid #c3e7fa;
   border-radius: 999px;
-  background: #effaf4;
-  color: #16794b;
+  background: #e9f7fe;
+  color: var(--blue-ink);
   font-size: 13px;
   font-weight: 600;
 }
@@ -562,14 +562,14 @@ header {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #12b76a;
+  background: var(--blue);
 }
 .live-dot:after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: #12b76a;
+  background: var(--blue);
   animation: live-pulse 1.8s ease-out infinite;
 }
 @keyframes live-pulse {
