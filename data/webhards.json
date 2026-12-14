@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "metricsDate": "2026-12-07",
+  "updated": "2026-12-14",
+  "metricsDate": "2026-12-14",
   "searchAnchor": "ondisk",
   "weights": {
     "popularity": 40,
@@ -40,16 +40,16 @@
       ],
       "metrics": {
         "playApp": "com.ondisk.mobile4v18M",
-        "downloads": 975706,
-        "rating": 4.76,
-        "ratingCount": 15455,
+        "downloads": 977989,
+        "rating": 4.77,
+        "ratingCount": 15484,
         "search": 100.0,
-        "searchChange": -0.144
+        "searchChange": -0.007
       },
-      "index": 91.4,
+      "index": 93.1,
       "parts": {
-        "popularity": 32.3,
-        "usability": 34.1,
+        "popularity": 33.9,
+        "usability": 34.2,
         "affection": 25.0
       }
     },
@@ -60,7 +60,7 @@
       "url": "https://www.filesun.com/",
       "logo": "assets/filesun.svg",
       "color": "#ff7a29",
-      "score": "4.5",
+      "score": "4.6",
       "reason": "다양한 장르와 프로모션을 함께 살펴보기 좋은 서비스",
       "tags": "#프로모션 #여러장르",
       "benefits": [
@@ -75,16 +75,16 @@
       ],
       "metrics": {
         "playApp": "com.is.filesun.version4",
-        "downloads": 788032,
-        "rating": 4.72,
-        "ratingCount": 15175,
-        "search": 41.03,
-        "searchChange": -0.315
+        "downloads": 789342,
+        "rating": 4.74,
+        "ratingCount": 15220,
+        "search": 39.62,
+        "searchChange": -0.112
       },
-      "index": 81.0,
+      "index": 83.2,
       "parts": {
-        "popularity": 23.1,
-        "usability": 32.9,
+        "popularity": 25.3,
+        "usability": 33.0,
         "affection": 24.9
       }
     },
@@ -106,15 +106,15 @@
       ],
       "metrics": {
         "playApp": "com.mnt.aos.yesfile.shortcuts",
-        "downloads": 692457,
+        "downloads": 693918,
         "rating": 3.8,
-        "ratingCount": 1624,
-        "search": 62.74,
-        "searchChange": -0.131
+        "ratingCount": 1625,
+        "search": 63.14,
+        "searchChange": 0.016
       },
-      "index": 74.5,
+      "index": 76.3,
       "parts": {
-        "popularity": 28.7,
+        "popularity": 30.5,
         "usability": 29.4,
         "affection": 16.3
       }
@@ -141,15 +141,15 @@
       ],
       "metrics": {
         "playApp": "com.funbox.jlsco",
-        "downloads": 304831,
-        "rating": 4.31,
-        "ratingCount": 453,
-        "search": 91.9,
-        "searchChange": -0.151
+        "downloads": 305768,
+        "rating": 4.29,
+        "ratingCount": 456,
+        "search": 91.97,
+        "searchChange": 0.0
       },
-      "index": 69.9,
+      "index": 71.6,
       "parts": {
-        "popularity": 31.5,
+        "popularity": 33.3,
         "usability": 26.9,
         "affection": 11.4
       }
@@ -176,15 +176,15 @@
       ],
       "metrics": {
         "playApp": "com.me.filemong",
-        "downloads": 264636,
+        "downloads": 264901,
         "rating": 4.82,
-        "ratingCount": 5037,
-        "search": 24.02,
-        "searchChange": -0.167
+        "ratingCount": 5039,
+        "search": 23.97,
+        "searchChange": -0.0
       },
-      "index": 68.9,
+      "index": 70.9,
       "parts": {
-        "popularity": 20.7,
+        "popularity": 22.7,
         "usability": 27.6,
         "affection": 20.7
       }
@@ -196,7 +196,7 @@
       "url": "https://kdisk.co.kr/",
       "logo": "assets/kdisk.svg",
       "color": "#84cc16",
-      "score": "3.8",
+      "score": "3.9",
       "reason": "간결한 화면과 직관적인 카테고리가 돋보이는 서비스",
       "tags": "#쉬운탐색 #다양한장르",
       "benefits": [
@@ -211,15 +211,15 @@
       ],
       "metrics": {
         "playApp": "com.kdisk.mobileapp5",
-        "downloads": 65369,
-        "rating": 4.89,
-        "ratingCount": 619,
-        "search": 29.94,
-        "searchChange": -0.15
+        "downloads": 66824,
+        "rating": 4.88,
+        "ratingCount": 624,
+        "search": 29.92,
+        "searchChange": -0.002
       },
-      "index": 55.5,
+      "index": 57.3,
       "parts": {
-        "popularity": 22.6,
+        "popularity": 24.4,
         "usability": 20.3,
         "affection": 12.6
       }
@@ -245,19 +245,19 @@
       ],
       "metrics": {
         "playApp": "com.FNoriShopGo",
-        "downloads": 87911,
+        "downloads": 88301,
         "rating": 4.26,
         "ratingCount": 215,
-        "search": 39.37,
-        "searchChange": -0.143
+        "search": 39.32,
+        "searchChange": -0.006
       },
-      "index": 54.0,
+      "index": 55.6,
       "parts": {
-        "popularity": 24.9,
+        "popularity": 26.5,
         "usability": 20.6,
-        "affection": 8.6
+        "affection": 8.5
       },
-      "score": "3.7"
+      "score": "3.8"
     },
     {
       "id": "filebogo",
@@ -266,7 +266,7 @@
       "url": "https://www.filebogo.com/",
       "logo": "assets/filebogo.svg",
       "color": "#ca8a04",
-      "score": "3.6",
+      "score": "3.7",
       "reason": "영상 위주 자료를 빠르게 찾아보기 좋은 서비스",
       "tags": "#영상자료 #빠른검색",
       "benefits": [
@@ -277,52 +277,48 @@
       ],
       "metrics": {
         "playApp": "com.winpeople.filebogo",
-        "downloads": 193988,
+        "downloads": 194169,
         "rating": 3.52,
         "ratingCount": 4036,
         "search": 5.53,
-        "searchChange": -0.141
+        "searchChange": 0.006
       },
-      "index": 50.9,
+      "index": 52.6,
       "parts": {
-        "popularity": 9.3,
+        "popularity": 11.1,
         "usability": 21.7,
         "affection": 19.8
       }
     },
     {
-      "id": "filecookie",
-      "name": "파일쿠키",
+      "id": "filemaru",
+      "name": "파일마루",
       "status": "ready",
-      "url": "https://www.filekuki.com/",
-      "logo": "assets/filecookie.svg",
-      "color": "#a16207",
-      "score": "3.5",
-      "reason": "가벼운 화면과 간단한 결제 흐름을 갖춘 서비스",
-      "tags": "#간편결제 #가벼운화면",
+      "url": "https://www.filemaru.com/",
+      "logo": "assets/filemaru.svg",
+      "color": "#0f766e",
+      "score": "3.6",
+      "reason": "카테고리별로 자료를 정리해 찾기 쉬운 서비스",
+      "tags": "#카테고리 #자료정리",
       "benefits": [
         {
-          "kind": "join",
-          "text": "가입 1,000P"
-        },
-        {
           "kind": "event",
-          "text": "VIP 이벤트"
+          "text": "인스타 팔로우 이벤트"
         }
       ],
       "metrics": {
-        "playApp": "com.filekukiv6",
-        "downloads": 61549,
-        "rating": 4.55,
-        "ratingCount": 1209,
-        "search": 22.4,
-        "searchChange": -0.49
+        "playApp": "com.mideak.fmav7",
+        "downloads": 225986,
+        "rating": 2.44,
+        "ratingCount": 752,
+        "search": 12.63,
+        "searchChange": 0.038
       },
-      "index": 50.6,
+      "index": 51.9,
       "parts": {
-        "popularity": 16.2,
-        "usability": 19.2,
-        "affection": 15.2
+        "popularity": 18.0,
+        "usability": 20.6,
+        "affection": 13.3
       }
     },
     {
@@ -347,48 +343,52 @@
       ],
       "metrics": {
         "playApp": "com.ssadafile.app.ssadafilev1",
-        "downloads": 232390,
-        "rating": 4.46,
-        "ratingCount": 2171,
-        "search": 4.08,
-        "searchChange": -0.147
+        "downloads": 232667,
+        "rating": 4.45,
+        "ratingCount": 2172,
+        "search": 4.1,
+        "searchChange": 0.003
       },
-      "index": 50.0,
+      "index": 51.8,
       "parts": {
-        "popularity": 6.8,
+        "popularity": 8.7,
         "usability": 25.7,
-        "affection": 17.5
+        "affection": 17.4
       }
     },
     {
-      "id": "filemaru",
-      "name": "파일마루",
+      "id": "filecookie",
+      "name": "파일쿠키",
       "status": "ready",
-      "url": "https://www.filemaru.com/",
-      "logo": "assets/filemaru.svg",
-      "color": "#0f766e",
+      "url": "https://www.filekuki.com/",
+      "logo": "assets/filecookie.svg",
+      "color": "#a16207",
       "score": "3.5",
-      "reason": "카테고리별로 자료를 정리해 찾기 쉬운 서비스",
-      "tags": "#카테고리 #자료정리",
+      "reason": "가벼운 화면과 간단한 결제 흐름을 갖춘 서비스",
+      "tags": "#간편결제 #가벼운화면",
       "benefits": [
         {
+          "kind": "join",
+          "text": "가입 1,000P"
+        },
+        {
           "kind": "event",
-          "text": "인스타 팔로우 이벤트"
+          "text": "VIP 이벤트"
         }
       ],
       "metrics": {
-        "playApp": "com.mideak.fmav7",
-        "downloads": 225819,
-        "rating": 2.44,
-        "ratingCount": 752,
-        "search": 12.49,
-        "searchChange": -0.141
+        "playApp": "com.filekukiv6",
+        "downloads": 61779,
+        "rating": 4.57,
+        "ratingCount": 1216,
+        "search": 18.83,
+        "searchChange": -0.47
       },
-      "index": 49.8,
+      "index": 49.5,
       "parts": {
-        "popularity": 15.8,
-        "usability": 20.6,
-        "affection": 13.4
+        "popularity": 15.1,
+        "usability": 19.2,
+        "affection": 15.2
       }
     },
     {
@@ -416,14 +416,14 @@
         "downloads": 60150,
         "rating": 3.91,
         "ratingCount": 114,
-        "search": 26.06,
-        "searchChange": -0.156
+        "search": 26.1,
+        "searchChange": 0.011
       },
-      "index": 46.0,
+      "index": 47.9,
       "parts": {
-        "popularity": 21.4,
+        "popularity": 23.5,
         "usability": 18.4,
-        "affection": 6.1
+        "affection": 6.0
       }
     },
     {
@@ -444,17 +444,17 @@
       ],
       "metrics": {
         "playApp": "com.todisk.aosdown",
-        "downloads": 73220,
+        "downloads": 73459,
         "rating": 3.13,
-        "ratingCount": 222,
-        "search": 14.18,
-        "searchChange": -0.097
+        "ratingCount": 223,
+        "search": 14.6,
+        "searchChange": 0.068
       },
-      "index": 44.0,
+      "index": 46.1,
       "parts": {
-        "popularity": 17.3,
+        "popularity": 19.5,
         "usability": 17.9,
-        "affection": 8.7
+        "affection": 8.6
       }
     },
     {
@@ -475,16 +475,16 @@
       ],
       "metrics": {
         "playApp": "com.me.filestar2",
-        "downloads": 16755,
-        "rating": 3.78,
-        "ratingCount": 23,
-        "search": 2.95,
-        "searchChange": -0.172
+        "downloads": 16860,
+        "rating": 3.67,
+        "ratingCount": 24,
+        "search": 2.94,
+        "searchChange": 0.007
       },
-      "index": 16.2,
+      "index": 18.3,
       "parts": {
-        "popularity": 3.9,
-        "usability": 12.3,
+        "popularity": 6.1,
+        "usability": 12.2,
         "affection": 0.0
       }
     },
@@ -510,19 +510,19 @@
     }
   ],
   "previousRanks": {
-    "week": "2026-11-30",
+    "week": "2026-12-07",
     "ranks": {
       "ondisk": 0,
       "filesun": 1,
       "yesfile": 2,
-      "filemong": 3,
-      "filejo": 4,
-      "filebogo": 5,
-      "kdisk": 6,
-      "filenori": 7,
+      "filejo": 3,
+      "filemong": 4,
+      "kdisk": 5,
+      "filenori": 6,
+      "filebogo": 7,
       "filecookie": 8,
-      "filemaru": 9,
-      "ssadafile": 10,
+      "ssadafile": 9,
+      "filemaru": 10,
       "filecity": 11,
       "todisk": 12,
       "filestar": 13

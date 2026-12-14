@@ -791,5 +791,105 @@
    "search": 2.95,
    "searchChange": -0.172
   }
+ },
+ "2026-12-14": {
+  "ondisk": {
+   "downloads": 977989,
+   "rating": 4.77,
+   "ratingCount": 15484,
+   "search": 100.0,
+   "searchChange": -0.007
+  },
+  "filesun": {
+   "downloads": 789342,
+   "rating": 4.74,
+   "ratingCount": 15220,
+   "search": 39.62,
+   "searchChange": -0.112
+  },
+  "yesfile": {
+   "downloads": 693918,
+   "rating": 3.8,
+   "ratingCount": 1625,
+   "search": 63.14,
+   "searchChange": 0.016
+  },
+  "filejo": {
+   "downloads": 305768,
+   "rating": 4.29,
+   "ratingCount": 456,
+   "search": 91.97,
+   "searchChange": 0.0
+  },
+  "filemong": {
+   "downloads": 264901,
+   "rating": 4.82,
+   "ratingCount": 5039,
+   "search": 23.97,
+   "searchChange": -0.0
+  },
+  "kdisk": {
+   "downloads": 66824,
+   "rating": 4.88,
+   "ratingCount": 624,
+   "search": 29.92,
+   "searchChange": -0.002
+  },
+  "filenori": {
+   "downloads": 88301,
+   "rating": 4.26,
+   "ratingCount": 215,
+   "search": 39.32,
+   "searchChange": -0.006
+  },
+  "filebogo": {
+   "downloads": 194169,
+   "rating": 3.52,
+   "ratingCount": 4036,
+   "search": 5.53,
+   "searchChange": 0.006
+  },
+  "filecookie": {
+   "downloads": 61779,
+   "rating": 4.57,
+   "ratingCount": 1216,
+   "search": 18.83,
+   "searchChange": -0.47
+  },
+  "ssadafile": {
+   "downloads": 232667,
+   "rating": 4.45,
+   "ratingCount": 2172,
+   "search": 4.1,
+   "searchChange": 0.003
+  },
+  "filemaru": {
+   "downloads": 225986,
+   "rating": 2.44,
+   "ratingCount": 752,
+   "search": 12.63,
+   "searchChange": 0.038
+  },
+  "filecity": {
+   "downloads": 60150,
+   "rating": 3.91,
+   "ratingCount": 114,
+   "search": 26.1,
+   "searchChange": 0.011
+  },
+  "todisk": {
+   "downloads": 73459,
+   "rating": 3.13,
+   "ratingCount": 223,
+   "search": 14.6,
+   "searchChange": 0.068
+  },
+  "filestar": {
+   "downloads": 16860,
+   "rating": 3.67,
+   "ratingCount": 24,
+   "search": 2.94,
+   "searchChange": 0.007
+  }
  }
 }
