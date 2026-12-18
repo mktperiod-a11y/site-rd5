@@ -37,6 +37,16 @@ def widen(policy):
     return "; ".join(out)
 
 
+# page groups for GA's content group: one name per kind of page
+GROUPS = {"index.html": "home", "picks.html": "picks", "criteria.html": "criteria",
+          "content-guide.html": "content_guide", "404.html": "not_found"}
+
+
+def group(page):
+    rel = page.relative_to(site).as_posix()
+    return "detail" if rel.startswith("webhard/") else GROUPS.get(rel, "other")
+
+
 changed = 0
 for page in site.rglob("*.html"):
     text = page.read_text(encoding="utf-8")
@@ -45,7 +55,7 @@ for page in site.rglob("*.html"):
     if ga_id:
         loader = (
             f'<script async src="{TAG}/gtag/js?id={ga_id}"></script>'
-            f'<script src="https://site-url.invalid/assets/js/ga.js?v=1" data-ga-id="{ga_id}"></script>'
+            f'<script src="https://site-url.invalid/assets/js/ga.js?v=2" data-ga-id="{ga_id}" data-ga-group="{group(page)}"></script>'
         )
         text = text.replace(MARKER, loader)
         text = re.sub(

@@ -64,7 +64,8 @@ def card(i, s):
         f'<article class="card{" top" if i < 3 else ""}">'
         f'<span class="rank-flag">{i + 1}</span>'
         f'<div class="visual"><img src="{s["logo"]}" alt="{e(s["name"])} 로고" width="170" height="76" loading="{loading}"></div>'
-        f'<div class="card-body"><h2><a href="webhard/{s["id"]}/">{e(s["name"])}</a>{move(i, s)}</h2><p class="tags">{tags}</p>'
+        f'<div class="card-body"><h2><a href="webhard/{s["id"]}/" data-ga-event="select_service" data-ga-service="{s["id"]}" '
+        f'data-ga-placement="webhard_card" data-ga-rank="{i + 1}">{e(s["name"])}</a>{move(i, s)}</h2><p class="tags">{tags}</p>'
         f'<div class="reason"><b>선정이유</b><span>{e(s["reason"])}</span></div>'
         f'<div class="trust"><b>종합신뢰도</b><span class="stars" aria-hidden="true">{stars(s["score"])}</span>'
         f'<span class="score">{s["score"]}<small>/5</small></span></div>'
@@ -171,7 +172,8 @@ def benefit_rows():
         for b in s["benefits"]:
             first = s["id"] in shown and s["id"] not in used
             used |= {s["id"]} if first else set()
-            rows += (f'\n            <li data-id="{s["id"]}"{"" if first else " hidden"}><a href="webhard/{s["id"]}/">{e(s["name"])}</a>'
+            rows += (f'\n            <li data-id="{s["id"]}"{"" if first else " hidden"}><a href="webhard/{s["id"]}/" '
+                     f'data-ga-event="select_service" data-ga-service="{s["id"]}" data-ga-placement="benefit_box">{e(s["name"])}</a>'
                      f'<b title="{e(b["text"])}">{e(b["text"])}</b></li>')
     return rows + "\n          "
 
@@ -207,7 +209,8 @@ def compare_row(i, s):
     app = has_app_numbers(s)
     cells = [
         f"<td>{i + 1}</td>",
-        f'<th scope="row"><a href="webhard/{s["id"]}/">{e(s["name"])}</a></th>',
+        f'<th scope="row"><a href="webhard/{s["id"]}/" data-ga-event="select_service" data-ga-service="{s["id"]}" '
+        f'data-ga-placement="compare_table" data-ga-rank="{i + 1}">{e(s["name"])}</a></th>',
         f"<td>{e(benefit_text(s, 'join') or '–')}</td>",
         f"<td>{e(benefit_text(s, 'event') or '–')}</td>",
         f"<td>{'★ ' + format(m['rating'], '.1f') if app else '–'}</td>",
@@ -275,7 +278,8 @@ def picks_html():
         if len(hits) < 2:
             continue
         rows = "".join(
-            f'\n          <li><b class="pick-rank">{n}</b><a href="webhard/{x["id"]}/">{e(x["name"])}</a>'
+            f'\n          <li><b class="pick-rank">{n}</b><a href="webhard/{x["id"]}/" '
+                f'data-ga-event="select_service" data-ga-service="{x["id"]}" data-ga-placement="picks_list">{e(x["name"])}</a>'
             f'<span class="pick-value">{e(label(x))}</span></li>' for n, x in enumerate(hits, 1))
         out += (f'\n      <section class="page-box pick" id="{key}">\n        <h2>{title}</h2>\n        <p>{desc}</p>'
                 f'\n        <ol class="pick-list">{rows}\n        </ol>\n      </section>')
@@ -350,7 +354,8 @@ def icon(x):
 def other_row(x):
     """A linked row: icon, name and one-line reason. No rank numbers."""
     return (
-        f'\n          <a class="other-row" href="../{x["id"]}/"><span class="other-icon">{icon(x)}</span>'
+        f'\n          <a class="other-row" href="../{x["id"]}/" data-ga-event="select_service" '
+        f'data-ga-service="{x["id"]}" data-ga-placement="other_webhards"><span class="other-icon">{icon(x)}</span>'
         f'<span class="other-text"><b>{e(x["name"])}</b><small>{e(x["reason"])}</small></span></a>'
     )
 
