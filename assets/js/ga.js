@@ -1,9 +1,11 @@
 // Google Analytics (gtag), loaded only when the deploy step was given a measurement ID.
+// Each page reports its kind as the content group.
 // Any element with data-ga-event sends that event on click; its other data-ga-* attributes
 // become the parameters in snake_case (data-ga-service -> service). Listens in the capture
 // phase so the event leaves before go.js opens the new tab and moves this one.
 (() => {
-  const id = document.currentScript && document.currentScript.dataset.gaId;
+  const script = document.currentScript;
+  const id = script && script.dataset.gaId;
   if (!id) return;
   window.dataLayer = window.dataLayer || [];
   function gtag() {
@@ -11,7 +13,8 @@
   }
   window.gtag = gtag;
   gtag("js", new Date());
-  gtag("config", id);
+  // content_group: home, detail, picks, criteria, content_guide, not_found
+  gtag("config", id, { content_group: script.dataset.gaGroup || "other" });
 
   document.addEventListener(
     "click",
