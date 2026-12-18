@@ -48,6 +48,10 @@ def approved_verify(path, tag):
     name = re.search(r'name\s*=\s*["\']([^"\']+)', tag, re.I)
     value = re.search(r'content\s*=\s*["\']([^"\']+)', tag, re.I)
     return bool(name and value) and (path, name.group(1).lower(), value.group(1)) in APPROVED_VERIFY
+# 소유자가 넣기로 한 분석 측정 ID: (파일, 값)이 정확히 같을 때만 통과 (2026-12 소유자 승인)
+APPROVED_IDS = {
+    (".github/workflows/deploy.yml", "G-S6ZLDCGTZR"),
+}
 # (설명, 정규식) — 계정·운영자와 이어지는 값
 IDENTIFIERS = [
     ("이메일 주소", re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")),
@@ -255,7 +259,7 @@ def check_files():
             line = text.count("\n", 0, match.start()) + 1
             fail(f"검색 등록 확인 코드가 들어 있습니다. {VERIFY_HINT}", path, line)
         for label, regex in IDENTIFIERS:
-            match = regex.search(text)
+            match = next((m for m in regex.finditer(text) if (path, m.group()) not in APPROVED_IDS), None)
             if match:
                 line = text.count("\n", 0, match.start()) + 1
                 fail(f"{label} 형식의 값이 들어 있습니다. 지우거나 소유자에게 먼저 확인하세요.", path, line)
