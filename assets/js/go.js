@@ -5,5 +5,12 @@ document.addEventListener("click", (e) => {
   if (!button) return;
   const root = document.body.dataset.root || "";
   window.open(`${root}go/${button.dataset.go}/`, "_blank", "noopener");
-  if (button.hasAttribute("data-detail")) location.href = `${root}webhard/${button.dataset.go}/`;
+  if (!button.hasAttribute("data-detail")) return;
+  // with analytics on, wait until its click event is sent (at most 0.8 s) before leaving the page
+  const next = () => (location.href = `${root}webhard/${button.dataset.go}/`);
+  if (!window.gtag || !button.dataset.gaEvent) return next();
+  let gone = false;
+  const once = () => gone || ((gone = true), next());
+  document.addEventListener("ga:sent", once, { once: true });
+  setTimeout(once, 800);
 });
