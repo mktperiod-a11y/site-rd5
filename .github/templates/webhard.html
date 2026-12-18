@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <!-- ga:head -->
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>{{name}} 순위·가입 혜택·이벤트 ({{updated_ym}}) | P2P사이트·웹하드 순위</title>
     <link rel="icon" href="{{root}}favicon.ico" sizes="16x16 32x32 48x48" />
@@ -107,7 +108,7 @@
           <div class="detail-logo"><img src="{{root}}{{logo}}" alt="{{name}} 로고" width="229" height="100" /></div>
           <p class="tags">{{tags}}</p>
           <div class="trust"><b>종합신뢰도</b><span class="stars" aria-hidden="true">{{stars}}</span><span class="score">{{score}}<small>/5</small></span></div>
-          <button type="button" class="go" data-go="{{id}}" aria-label="{{name}} 공식 사이트 새 창으로 열기">공식 사이트 이동 ›</button>
+          <button type="button" class="go" data-go="{{id}}" data-ga-event="go_service" data-ga-service="{{id}}" data-ga-placement="detail_box" data-ga-rank="{{rank}}" aria-label="{{name}} 공식 사이트 새 창으로 열기">공식 사이트 이동 ›</button>
         </section>
       </div>
       <div class="detail-top detail-benefits">
