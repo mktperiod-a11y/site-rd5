@@ -68,7 +68,8 @@ def card(i, s):
         f'<div class="reason"><b>선정이유</b><span>{e(s["reason"])}</span></div>'
         f'<div class="trust"><b>종합신뢰도</b><span class="stars" aria-hidden="true">{stars(s["score"])}</span>'
         f'<span class="score">{s["score"]}<small>/5</small></span></div>'
-        f'<button type="button" class="go" data-go="{s["id"]}" data-detail '
+        f'<button type="button" class="go" data-go="{s["id"]}" data-detail data-ga-event="go_service" '
+        f'data-ga-service="{s["id"]}" data-ga-placement="webhard_card" data-ga-rank="{i + 1}" '
         f'aria-label="{e(s["name"])} 사이트 새 창으로 열기">사이트 바로가기 ›</button></div></article>'
     )
 
