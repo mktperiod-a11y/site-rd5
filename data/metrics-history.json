@@ -891,5 +891,105 @@
    "search": 2.94,
    "searchChange": 0.007
   }
+ },
+ "2026-12-21": {
+  "ondisk": {
+   "downloads": 980226,
+   "rating": 4.75,
+   "ratingCount": 15525,
+   "search": 100.0,
+   "searchChange": -0.046
+  },
+  "filesun": {
+   "downloads": 790300,
+   "rating": 4.74,
+   "ratingCount": 15250,
+   "search": 37.52,
+   "searchChange": -0.227
+  },
+  "yesfile": {
+   "downloads": 695156,
+   "rating": 3.75,
+   "ratingCount": 1628,
+   "search": 61.96,
+   "searchChange": -0.126
+  },
+  "filejo": {
+   "downloads": 306698,
+   "rating": 4.25,
+   "ratingCount": 460,
+   "search": 89.5,
+   "searchChange": -0.149
+  },
+  "filemong": {
+   "downloads": 265242,
+   "rating": 4.82,
+   "ratingCount": 5046,
+   "search": 23.45,
+   "searchChange": -0.125
+  },
+  "kdisk": {
+   "downloads": 68944,
+   "rating": 4.85,
+   "ratingCount": 636,
+   "search": 29.78,
+   "searchChange": -0.065
+  },
+  "filenori": {
+   "downloads": 88874,
+   "rating": 4.23,
+   "ratingCount": 216,
+   "search": 38.71,
+   "searchChange": -0.115
+  },
+  "filebogo": {
+   "downloads": 194329,
+   "rating": 3.51,
+   "ratingCount": 4036,
+   "search": 5.41,
+   "searchChange": -0.141
+  },
+  "filemaru": {
+   "downloads": 226094,
+   "rating": 2.44,
+   "ratingCount": 752,
+   "search": 12.14,
+   "searchChange": -0.21
+  },
+  "ssadafile": {
+   "downloads": 232920,
+   "rating": 4.46,
+   "ratingCount": 2173,
+   "search": 3.95,
+   "searchChange": -0.215
+  },
+  "filecookie": {
+   "downloads": 61989,
+   "rating": 4.61,
+   "ratingCount": 1224,
+   "search": 14.32,
+   "searchChange": -0.363
+  },
+  "filecity": {
+   "downloads": 60150,
+   "rating": 3.91,
+   "ratingCount": 114,
+   "search": 25.53,
+   "searchChange": -0.137
+  },
+  "todisk": {
+   "downloads": 73717,
+   "rating": 3.13,
+   "ratingCount": 223,
+   "search": 14.55,
+   "searchChange": -0.107
+  },
+  "filestar": {
+   "downloads": 16972,
+   "rating": 3.67,
+   "ratingCount": 24,
+   "search": 2.86,
+   "searchChange": -0.158
+  }
  }
 }
