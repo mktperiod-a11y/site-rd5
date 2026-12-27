@@ -991,5 +991,105 @@
    "search": 2.86,
    "searchChange": -0.158
   }
+ },
+ "2026-12-28": {
+  "ondisk": {
+   "downloads": 981963,
+   "rating": 4.76,
+   "ratingCount": 15552,
+   "search": 100.0,
+   "searchChange": -0.19
+  },
+  "filesun": {
+   "downloads": 791235,
+   "rating": 4.74,
+   "ratingCount": 15290,
+   "search": 34.62,
+   "searchChange": -0.222
+  },
+  "yesfile": {
+   "downloads": 696227,
+   "rating": 3.75,
+   "ratingCount": 1628,
+   "search": 62.33,
+   "searchChange": -0.155
+  },
+  "filejo": {
+   "downloads": 307619,
+   "rating": 4.25,
+   "ratingCount": 460,
+   "search": 89.02,
+   "searchChange": -0.177
+  },
+  "filemong": {
+   "downloads": 265507,
+   "rating": 4.82,
+   "ratingCount": 5052,
+   "search": 23.28,
+   "searchChange": -0.187
+  },
+  "kdisk": {
+   "downloads": 70167,
+   "rating": 4.87,
+   "ratingCount": 651,
+   "search": 29.95,
+   "searchChange": -0.166
+  },
+  "filenori": {
+   "downloads": 89338,
+   "rating": 4.23,
+   "ratingCount": 216,
+   "search": 38.33,
+   "searchChange": -0.197
+  },
+  "filebogo": {
+   "downloads": 194479,
+   "rating": 3.51,
+   "ratingCount": 4035,
+   "search": 5.39,
+   "searchChange": -0.183
+  },
+  "ssadafile": {
+   "downloads": 233117,
+   "rating": 4.46,
+   "ratingCount": 2173,
+   "search": 3.84,
+   "searchChange": -0.241
+  },
+  "filecookie": {
+   "downloads": 62169,
+   "rating": 4.65,
+   "ratingCount": 1236,
+   "search": 13.1,
+   "searchChange": -0.24
+  },
+  "filemaru": {
+   "downloads": 226198,
+   "rating": 2.44,
+   "ratingCount": 752,
+   "search": 12.06,
+   "searchChange": -0.211
+  },
+  "filecity": {
+   "downloads": 60150,
+   "rating": 3.91,
+   "ratingCount": 114,
+   "search": 25.4,
+   "searchChange": -0.181
+  },
+  "todisk": {
+   "downloads": 74141,
+   "rating": 3.16,
+   "ratingCount": 227,
+   "search": 15.46,
+   "searchChange": 0.045
+  },
+  "filestar": {
+   "downloads": 17102,
+   "rating": 3.67,
+   "ratingCount": 24,
+   "search": 2.86,
+   "searchChange": -0.141
+  }
  }
 }

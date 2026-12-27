@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "metricsDate": "2026-12-21",
+  "updated": "2026-12-28",
+  "metricsDate": "2026-12-28",
   "searchAnchor": "ondisk",
   "weights": {
     "popularity": 40,
@@ -40,15 +40,15 @@
       ],
       "metrics": {
         "playApp": "com.ondisk.mobile4v18M",
-        "downloads": 980226,
-        "rating": 4.75,
-        "ratingCount": 15525,
+        "downloads": 981963,
+        "rating": 4.76,
+        "ratingCount": 15552,
         "search": 100.0,
-        "searchChange": -0.046
+        "searchChange": -0.19
       },
-      "index": 92.6,
+      "index": 90.9,
       "parts": {
-        "popularity": 33.4,
+        "popularity": 31.7,
         "usability": 34.1,
         "affection": 25.0
       }
@@ -60,7 +60,7 @@
       "url": "https://www.filesun.com/",
       "logo": "assets/filesun.svg",
       "color": "#ff7a29",
-      "score": "4.5",
+      "score": "4.6",
       "reason": "다양한 장르와 프로모션을 함께 살펴보기 좋은 서비스",
       "tags": "#프로모션 #여러장르",
       "benefits": [
@@ -75,15 +75,15 @@
       ],
       "metrics": {
         "playApp": "com.is.filesun.version4",
-        "downloads": 790300,
+        "downloads": 791235,
         "rating": 4.74,
-        "ratingCount": 15250,
-        "search": 37.52,
-        "searchChange": -0.227
+        "ratingCount": 15290,
+        "search": 34.62,
+        "searchChange": -0.222
       },
-      "index": 81.4,
+      "index": 80.9,
       "parts": {
-        "popularity": 23.6,
+        "popularity": 23.0,
         "usability": 33.0,
         "affection": 24.9
       }
@@ -106,15 +106,15 @@
       ],
       "metrics": {
         "playApp": "com.mnt.aos.yesfile.shortcuts",
-        "downloads": 695156,
+        "downloads": 696227,
         "rating": 3.75,
         "ratingCount": 1628,
-        "search": 61.96,
-        "searchChange": -0.126
+        "search": 62.33,
+        "searchChange": -0.155
       },
-      "index": 74.3,
+      "index": 74.0,
       "parts": {
-        "popularity": 28.7,
+        "popularity": 28.4,
         "usability": 29.3,
         "affection": 16.3
       }
@@ -141,15 +141,15 @@
       ],
       "metrics": {
         "playApp": "com.funbox.jlsco",
-        "downloads": 306698,
+        "downloads": 307619,
         "rating": 4.25,
         "ratingCount": 460,
-        "search": 89.5,
-        "searchChange": -0.149
+        "search": 89.02,
+        "searchChange": -0.177
       },
-      "index": 69.5,
+      "index": 69.1,
       "parts": {
-        "popularity": 31.3,
+        "popularity": 31.0,
         "usability": 26.8,
         "affection": 11.4
       }
@@ -176,15 +176,15 @@
       ],
       "metrics": {
         "playApp": "com.me.filemong",
-        "downloads": 265242,
+        "downloads": 265507,
         "rating": 4.82,
-        "ratingCount": 5046,
-        "search": 23.45,
-        "searchChange": -0.125
+        "ratingCount": 5052,
+        "search": 23.28,
+        "searchChange": -0.187
       },
-      "index": 69.3,
+      "index": 68.5,
       "parts": {
-        "popularity": 21.1,
+        "popularity": 20.3,
         "usability": 27.5,
         "affection": 20.7
       }
@@ -211,16 +211,16 @@
       ],
       "metrics": {
         "playApp": "com.kdisk.mobileapp5",
-        "downloads": 68944,
-        "rating": 4.85,
-        "ratingCount": 636,
-        "search": 29.78,
-        "searchChange": -0.065
+        "downloads": 70167,
+        "rating": 4.87,
+        "ratingCount": 651,
+        "search": 29.95,
+        "searchChange": -0.166
       },
-      "index": 56.7,
+      "index": 55.8,
       "parts": {
-        "popularity": 23.7,
-        "usability": 20.4,
+        "popularity": 22.5,
+        "usability": 20.5,
         "affection": 12.7
       }
     },
@@ -245,15 +245,15 @@
       ],
       "metrics": {
         "playApp": "com.FNoriShopGo",
-        "downloads": 88874,
+        "downloads": 89338,
         "rating": 4.23,
         "ratingCount": 216,
-        "search": 38.71,
-        "searchChange": -0.115
+        "search": 38.33,
+        "searchChange": -0.197
       },
-      "index": 54.1,
+      "index": 53.1,
       "parts": {
-        "popularity": 25.1,
+        "popularity": 24.1,
         "usability": 20.5,
         "affection": 8.5
       },
@@ -277,52 +277,17 @@
       ],
       "metrics": {
         "playApp": "com.winpeople.filebogo",
-        "downloads": 194329,
+        "downloads": 194479,
         "rating": 3.51,
-        "ratingCount": 4036,
-        "search": 5.41,
-        "searchChange": -0.141
+        "ratingCount": 4035,
+        "search": 5.39,
+        "searchChange": -0.183
       },
-      "index": 50.8,
+      "index": 50.2,
       "parts": {
-        "popularity": 9.3,
-        "usability": 21.7,
+        "popularity": 8.8,
+        "usability": 21.6,
         "affection": 19.8
-      }
-    },
-    {
-      "id": "ssadafile",
-      "name": "싸다파일",
-      "status": "ready",
-      "url": "https://ssadafile.com/",
-      "logo": "assets/ssada.svg",
-      "color": "#7c2d12",
-      "score": "3.6",
-      "reason": "신규 혜택과 구독형 이용 방식을 비교하기 좋은 서비스",
-      "tags": "#신규인기 #이벤트",
-      "benefits": [
-        {
-          "kind": "join",
-          "text": "가입 300P"
-        },
-        {
-          "kind": "event",
-          "text": "페이백 이벤트"
-        }
-      ],
-      "metrics": {
-        "playApp": "com.ssadafile.app.ssadafilev1",
-        "downloads": 232920,
-        "rating": 4.46,
-        "ratingCount": 2173,
-        "search": 3.95,
-        "searchChange": -0.215
-      },
-      "index": 49.1,
-      "parts": {
-        "popularity": 6.0,
-        "usability": 25.7,
-        "affection": 17.4
       }
     },
     {
@@ -332,7 +297,7 @@
       "url": "https://www.filekuki.com/",
       "logo": "assets/filecookie.svg",
       "color": "#a16207",
-      "score": "3.5",
+      "score": "3.6",
       "reason": "가벼운 화면과 간단한 결제 흐름을 갖춘 서비스",
       "tags": "#간편결제 #가벼운화면",
       "benefits": [
@@ -347,16 +312,16 @@
       ],
       "metrics": {
         "playApp": "com.filekukiv6",
-        "downloads": 61989,
-        "rating": 4.61,
-        "ratingCount": 1224,
-        "search": 14.32,
-        "searchChange": -0.363
+        "downloads": 62169,
+        "rating": 4.65,
+        "ratingCount": 1236,
+        "search": 13.1,
+        "searchChange": -0.24
       },
-      "index": 48.8,
+      "index": 49.7,
       "parts": {
-        "popularity": 14.3,
-        "usability": 19.3,
+        "popularity": 15.1,
+        "usability": 19.4,
         "affection": 15.2
       }
     },
@@ -378,17 +343,83 @@
       ],
       "metrics": {
         "playApp": "com.mideak.fmav7",
-        "downloads": 226094,
+        "downloads": 226198,
         "rating": 2.44,
         "ratingCount": 752,
-        "search": 12.14,
-        "searchChange": -0.21
+        "search": 12.06,
+        "searchChange": -0.211
       },
-      "index": 48.7,
+      "index": 48.6,
       "parts": {
-        "popularity": 14.9,
+        "popularity": 14.8,
         "usability": 20.5,
         "affection": 13.3
+      }
+    },
+    {
+      "id": "ssadafile",
+      "name": "싸다파일",
+      "status": "ready",
+      "url": "https://ssadafile.com/",
+      "logo": "assets/ssada.svg",
+      "color": "#7c2d12",
+      "score": "3.5",
+      "reason": "신규 혜택과 구독형 이용 방식을 비교하기 좋은 서비스",
+      "tags": "#신규인기 #이벤트",
+      "benefits": [
+        {
+          "kind": "join",
+          "text": "가입 300P"
+        },
+        {
+          "kind": "event",
+          "text": "페이백 이벤트"
+        }
+      ],
+      "metrics": {
+        "playApp": "com.ssadafile.app.ssadafilev1",
+        "downloads": 233117,
+        "rating": 4.46,
+        "ratingCount": 2173,
+        "search": 3.84,
+        "searchChange": -0.241
+      },
+      "index": 48.5,
+      "parts": {
+        "popularity": 5.4,
+        "usability": 25.7,
+        "affection": 17.4
+      }
+    },
+    {
+      "id": "todisk",
+      "name": "투디스크",
+      "status": "ready",
+      "url": "https://www.todisk.com/",
+      "logo": "assets/todisk.svg",
+      "color": "#6b21a8",
+      "score": "3.5",
+      "reason": "PC와 모바일에서 익숙한 이용 환경을 제공하는 서비스",
+      "tags": "#PC모바일 #자료검색",
+      "benefits": [
+        {
+          "kind": "event",
+          "text": "선착순 이용권 100원"
+        }
+      ],
+      "metrics": {
+        "playApp": "com.todisk.aosdown",
+        "downloads": 74141,
+        "rating": 3.16,
+        "ratingCount": 227,
+        "search": 15.46,
+        "searchChange": 0.045
+      },
+      "index": 46.4,
+      "parts": {
+        "popularity": 19.8,
+        "usability": 17.9,
+        "affection": 8.7
       }
     },
     {
@@ -416,45 +447,14 @@
         "downloads": 60150,
         "rating": 3.91,
         "ratingCount": 114,
-        "search": 25.53,
-        "searchChange": -0.137
+        "search": 25.4,
+        "searchChange": -0.181
       },
-      "index": 46.0,
+      "index": 45.4,
       "parts": {
-        "popularity": 21.6,
+        "popularity": 21.0,
         "usability": 18.3,
         "affection": 6.0
-      }
-    },
-    {
-      "id": "todisk",
-      "name": "투디스크",
-      "status": "ready",
-      "url": "https://www.todisk.com/",
-      "logo": "assets/todisk.svg",
-      "color": "#6b21a8",
-      "score": "3.5",
-      "reason": "PC와 모바일에서 익숙한 이용 환경을 제공하는 서비스",
-      "tags": "#PC모바일 #자료검색",
-      "benefits": [
-        {
-          "kind": "event",
-          "text": "선착순 이용권 100원"
-        }
-      ],
-      "metrics": {
-        "playApp": "com.todisk.aosdown",
-        "downloads": 73717,
-        "rating": 3.13,
-        "ratingCount": 223,
-        "search": 14.55,
-        "searchChange": -0.107
-      },
-      "index": 44.0,
-      "parts": {
-        "popularity": 17.5,
-        "usability": 17.9,
-        "affection": 8.6
       }
     },
     {
@@ -475,15 +475,15 @@
       ],
       "metrics": {
         "playApp": "com.me.filestar2",
-        "downloads": 16972,
+        "downloads": 17102,
         "rating": 3.67,
         "ratingCount": 24,
         "search": 2.86,
-        "searchChange": -0.158
+        "searchChange": -0.141
       },
-      "index": 16.3,
+      "index": 16.5,
       "parts": {
-        "popularity": 4.1,
+        "popularity": 4.3,
         "usability": 12.2,
         "affection": 0.0
       }
@@ -510,7 +510,7 @@
     }
   ],
   "previousRanks": {
-    "week": "2026-12-14",
+    "week": "2026-12-21",
     "ranks": {
       "ondisk": 0,
       "filesun": 1,
@@ -519,8 +519,8 @@
       "filemong": 4,
       "kdisk": 5,
       "filenori": 6,
-      "ssadafile": 7,
-      "filebogo": 8,
+      "filebogo": 7,
+      "ssadafile": 8,
       "filemaru": 9,
       "filecookie": 10,
       "filecity": 11,
