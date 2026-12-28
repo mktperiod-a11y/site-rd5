@@ -161,18 +161,27 @@ tokens = {
     ),
     "{{ranking_list}}": "\n".join(f"{i + 1}. {s['name']} (종합 지수 {s['index']}): {s['reason']}" for i, s in enumerate(services)),
 }
+# always first in the home benefit box with its first (sign-up) line, when it is in this week's list (owner, 2026-12)
+PINNED_BENEFIT = "ondisk"
+
+
 def benefit_rows():
     """Home side box: every benefit of this week's top services, one row each. The page script shows five services
-    with one of their lines, a new draw on every load; without the script the first draw below stays visible."""
+    with one of their lines, a new draw on every load; without the script the first draw below stays visible.
+    The pinned service comes first with its first line, and the draw fills the other four places."""
     rng = random.Random(today.isoformat())
     pool = [s for s in services if s.get("benefits")]
-    shown = {s["id"] for s in rng.sample(pool, min(5, len(pool)))}
+    pool.sort(key=lambda s: s["id"] != PINNED_BENEFIT)
+    pinned = pool[0]["id"] if pool and pool[0]["id"] == PINNED_BENEFIT else None
+    rest = [s for s in pool if s["id"] != pinned]
+    shown = {pinned} | {s["id"] for s in rng.sample(rest, min(5 - bool(pinned), len(rest)))}
     rows, used = "", set()
     for s in pool:
         for b in s["benefits"]:
             first = s["id"] in shown and s["id"] not in used
             used |= {s["id"]} if first else set()
-            rows += (f'\n            <li data-id="{s["id"]}"{"" if first else " hidden"}><a href="webhard/{s["id"]}/" '
+            pin = " data-pin" if first and s["id"] == pinned else ""
+            rows += (f'\n            <li data-id="{s["id"]}"{pin}{"" if first else " hidden"}><a href="webhard/{s["id"]}/" '
                      f'data-ga-event="select_service" data-ga-service="{s["id"]}" data-ga-placement="benefit_box">{e(s["name"])}</a>'
                      f'<b title="{e(b["text"])}">{e(b["text"])}</b></li>')
     return rows + "\n          "
