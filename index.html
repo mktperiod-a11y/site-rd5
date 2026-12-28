@@ -219,13 +219,15 @@
       document.querySelector("#benefitMonth").textContent = `${new Date(Date.now() + 9 * 3600e3).getUTCMonth() + 1}월`;
       liveBadge(document.querySelector("#liveBadge"), document.querySelector(".chart-meta time"));
       faqLayout([...document.querySelectorAll(".faq-item")]);
-      // five services with one of their benefits, drawn again on every page load
+      // five services with one of their benefits, drawn again on every page load; the pinned row always leads
       function pickBenefits(list) {
         const rows = [...list.children];
+        const pin = list.querySelector("[data-pin]");
         const byId = {};
-        rows.forEach((li) => (byId[li.dataset.id] ||= []).push(li));
+        rows.forEach((li) => li.dataset.id !== pin?.dataset.id && (byId[li.dataset.id] ||= []).push(li));
         const shuffle = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((p) => p[1]);
-        const picked = shuffle(Object.keys(byId)).slice(0, 5).map((id) => shuffle(byId[id])[0]);
+        const drawn = shuffle(Object.keys(byId)).slice(0, pin ? 4 : 5).map((id) => shuffle(byId[id])[0]);
+        const picked = pin ? [pin, ...drawn] : drawn;
         rows.forEach((li) => (li.hidden = !picked.includes(li)));
         picked.forEach((li) => list.append(li));
       }
