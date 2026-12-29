@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "names": {
     "나혼자산다": "나 혼자 산다",
     "1박2일": "1박 2일",
@@ -18,117 +18,117 @@
   },
   "genres": {},
   "movie": {
-    "period": "2026.12.14 ~ 2026.12.20",
+    "period": "2026.12.21 ~ 2026.12.27",
     "items": [
       {
         "title": "어벤져스: 둠스데이",
         "opened": "2026-12-16",
-        "audience": 2777996,
-        "change": null
+        "audience": 1809783,
+        "change": 0
       },
       {
         "title": "듄: 파트 3",
         "opened": "2026-12-16",
-        "audience": 546148,
-        "change": 51
+        "audience": 629657,
+        "change": 0
       },
       {
         "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
         "opened": "2026-12-03",
-        "audience": 72962,
-        "change": -1
+        "audience": 133468,
+        "change": 0
       },
       {
-        "title": "폭설",
-        "opened": "2026-11-18",
-        "audience": 67268,
-        "change": -3
+        "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+        "opened": "2026-12-24",
+        "audience": 81414,
+        "change": 82
       },
       {
-        "title": "헥스: 마녀왕국",
-        "opened": "2026-11-25",
-        "audience": 28622,
-        "change": -2
+        "title": "극장판 치이카와: 인어 섬의 비밀",
+        "opened": "2026-09-30",
+        "audience": 49232,
+        "change": 2
       }
     ]
   },
   "drama": {
-    "period": "2026.12.14 ~ 2026.12.20",
+    "period": "2026.12.21 ~ 2026.12.27",
     "items": [
       {
         "title": "사랑이온다",
         "channel": "KBS2",
-        "rating": 16.6,
+        "rating": 16.4,
         "board": "지상파",
         "change": 0
       },
       {
         "title": "굿파트너2",
         "channel": "SBS",
-        "rating": 14.9,
+        "rating": 15.9,
         "board": "지상파",
         "change": 0
       },
       {
         "title": "엄마가미쳤어요",
         "channel": "KBS1",
-        "rating": 11.5,
+        "rating": 10.3,
         "board": "지상파",
         "change": 0
       },
       {
         "title": "욕망의덫",
         "channel": "KBS2",
-        "rating": 8.9,
+        "rating": 9.0,
         "board": "지상파",
         "change": 0
       },
       {
         "title": "기프트",
         "channel": "tvN",
-        "rating": 6.539,
+        "rating": 7.046,
         "board": "케이블",
         "change": 0
       }
     ]
   },
   "variety": {
-    "period": "2026.12.14 ~ 2026.12.20",
+    "period": "2026.12.21 ~ 2026.12.27",
     "items": [
       {
         "title": "미스터트롯4",
         "channel": "TV CHOSUN",
-        "rating": 10.646,
+        "rating": 11.93,
         "board": "종편",
-        "change": null
+        "change": 0
       },
       {
         "title": "미운 우리 새끼",
         "channel": "SBS",
-        "rating": 7.5,
+        "rating": 10.1,
         "board": "지상파",
-        "change": -1
+        "change": 0
       },
       {
-        "title": "인간극장",
+        "title": "전국노래자랑2026연말결선",
         "channel": "KBS1",
-        "rating": 7.3,
+        "rating": 8.2,
         "board": "지상파",
-        "change": 2
+        "change": null
       },
       {
         "title": "1박 2일",
         "channel": "KBS2",
-        "rating": 7.0,
+        "rating": 6.7,
         "board": "지상파",
-        "change": -2
+        "change": 0
       },
       {
-        "title": "전국노래자랑",
+        "title": "인간극장",
         "channel": "KBS1",
         "rating": 6.5,
         "board": "지상파",
-        "change": -1
+        "change": -2
       }
     ]
   }
